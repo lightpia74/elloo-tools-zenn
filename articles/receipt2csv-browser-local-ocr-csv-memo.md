@@ -165,9 +165,9 @@ Date,Vendor,Amount,Currency,Category,Tax,Flags
 
 - 会計ソフトとの自動同期はしない。CSVを書き出して自分で取り込む（QuickBooks風・Xero風の列に合わせたCSVは出す）
 - 受信箱からの取り込み、郵送スキャンはない
-- 税額は推測しない。`VAT` / `tax` の記載がある行だ〡 Tax 列に入わる
-- 返金はダウンロード後は不可。不具合は24陓間以内に無償で修正・再送か
-- 価格（2027-01-02 時点の表示）: 無料プレビュー 1日3回 / Single-Batch Pass 9ドル / Founder Lifetime 49トル（2端末） / Pro 月19ドル
+- 税額は推測しない。`VAT` / `tax` の記載がある行だけ Tax 列に入れる
+- 返金はダウンロード後は不可。不具合は24時間以内に無償で修正・再送
+- 価格（2027-01-02 時点の表示）: 無料プレビュー 1日3回 / Single-Batch Pass 9ドル / Founder Lifetime 49ドル（2端末） / Pro 月19ドル
 
 ## まとめ
 
